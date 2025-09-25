@@ -1,5 +1,5 @@
 # Gruvamp Modern for Winamp/Audacious
-![screenshot](Screenshots/1.png)
+![screenshot](Screenshots/2.png)
 
 ## Install Instructions
 1. Download this repository
