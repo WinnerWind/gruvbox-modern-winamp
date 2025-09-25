@@ -1,0 +1,8 @@
+[Text]
+Normal=#ebdbb2
+Current=#98971a
+NormalBG=#32302f
+SelectedBG=#504945
+Font=Helvetica
+MBBG=#282828
+MBFG=#928374
